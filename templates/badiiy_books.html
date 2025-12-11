@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Badiiy kitoblar</title>
+</head>
+<body>
+
+<h1>Badiiy kitoblar</h1>
+<hr>
+
+{% for book in books %}
+    <p>{{ book.nom }} — {{ book.janr }}</p>
+{% empty %}
+    <p>Badiiy kitoblar topilmadi.</p>
+{% endfor %}
+
+</body>
+</html>

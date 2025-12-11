@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Top mualliflar</title>
+</head>
+<body>
+
+<h1>Kitobi eng ko‘p 3 ta muallif</h1>
+<hr>
+
+{% for a in authors %}
+    <p>{{ forloop.counter }}. {{ a.ism }} — {{ a.kitob_soni }} ta kitob</p>
+{% empty %}
+    <p>Ma’lumot mavjud emas.</p>
+{% endfor %}
+
+</body>
+</html>

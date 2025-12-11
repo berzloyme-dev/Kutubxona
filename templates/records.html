@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Recordlar</title>
+</head>
+<body>
+
+<h1>Hamma recordlar</h1>
+<hr>
+
+{% for r in records %}
+    <p>
+        <a href="/record/{{ r.id }}/">
+            {{ r.talaba.ism }} — {{ r.kitob.nom }} ({{ r.olingan_sana }})
+        </a>
+    </p>
+{% empty %}
+    <p>Recordlar mavjud emas.</p>
+{% endfor %}
+
+</body>
+</html>

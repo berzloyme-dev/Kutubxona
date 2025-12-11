@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ book.nom }}</title>
+</head>
+<body>
+<h1>Kitob haqida ma’lumot</h1>
+<hr>
+
+<p><b>Nomi:</b> {{ book.nom }}</p>
+<p><b>Janri:</b> {{ book.janr }}</p>
+<p><b>Sahifasi:</b> {{ book.sahifa }}</p>
+<p><b>Muallifi:</b> {{ book.muallif.ism }}</p>
+
+<a href="/books/">← Orqaga</a>
+
+</body>
+</html>

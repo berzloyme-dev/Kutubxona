@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kutibxona | Mualliflar</title>
+</head>
+<body>
+<h1>Mualliflar roʻyxati</h1>
+<a href="/">Bosh sahifa</a>
+<hr>
+
+{% for author in authors %}
+<p>{{ forloop.counter }}.
+    <a href="/authors/{{ author.id }}/">{{ author.ism }}</a>
+</p>
+{% endfor %}
+
+</body>
+</html>

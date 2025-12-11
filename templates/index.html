@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kutubxona | Bosh sahifa</title>
+</head>
+<body>
+    <h1>Bosh sahifa</h1>
+    <hr>
+
+    <h2>Talabalar ro‘yxati</h2>
+    <ol>
+        {% for student in students %}
+            <li>{{ student.ism }}</li>
+        {% empty %}
+            <li>Talabalar topilmadi</li>
+        {% endfor %}
+    </ol>
+</body>
+</html>

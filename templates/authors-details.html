@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kutubxona | Muallif </title>
+</head>
+<body>
+<h1>{{ author.ism }} ma'lumotlari</h1>
+<p>Jinsi: {{ author.jins }}</p>
+<p>Tug'ilgan sana: {{ author.tugilgan_sana }}</p>
+<p>Kitob soni: {{ author.kitob_soni }}</p>
+<p>Tirikmi: {% if author.tirik %}Ha{% else %}Yo'q{% endif %}</p>
+
+<h2>Muallif kitoblari:</h2>
+<ul>
+    {% for k in kitoblar %}
+    <li>{{ k.nom }} — {{ k.janr }}, {{ k.sahifa }} sahifa</li>
+    {% endfor %}
+</ul>
+
+
+</body>
+</html>

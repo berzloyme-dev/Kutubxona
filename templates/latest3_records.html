@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Oxirgi 3 record</title>
+</head>
+<body>
+
+<h1>Eng oxirgi 3 ta record</h1>
+<hr>
+
+{% for r in records %}
+    <p>{{ r.talaba.ism }} — {{ r.kitob.nom }} ({{ r.olingan_sana }})</p>
+{% empty %}
+    <p>Recordlar topilmadi.</p>
+{% endfor %}
+
+</body>
+</html>

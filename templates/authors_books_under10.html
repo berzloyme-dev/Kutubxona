@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kitobi 10 dan kam mualliflar</title>
+</head>
+<body>
+
+<h1>Kitobi 10 dan kam bo‘lgan mualliflarning kitoblari</h1>
+<hr>
+
+{% for book in books %}
+    <p>{{ book.nom }} — {{ book.muallif.ism }} ({{ book.muallif.kitob_soni }} ta)</p>
+{% empty %}
+    <p>Kitoblar topilmadi.</p>
+{% endfor %}
+
+</body>
+</html>

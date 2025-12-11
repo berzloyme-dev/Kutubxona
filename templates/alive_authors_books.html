@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tirik mualliflar kitoblari</title>
+</head>
+<body>
+
+<h1>Tirik mualliflarning kitoblari</h1>
+<hr>
+
+{% for book in books %}
+    <p>{{ book.nom }} — {{ book.muallif.ism }}</p>
+{% empty %}
+    <p>Kitoblar yo‘q.</p>
+{% endfor %}
+
+</body>
+</html>

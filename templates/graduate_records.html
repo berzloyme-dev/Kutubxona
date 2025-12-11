@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bitiruvchi student recordlari</title>
+</head>
+<body>
+
+<h1>Bitiruvchi studentlarning recordlari</h1>
+<hr>
+
+{% for r in records %}
+    <p>{{ r.talaba.ism }} — {{ r.kitob.nom }} ({{ r.olingan_sana }})</p>
+{% empty %}
+    <p>Bitiruvchi studentlar recordi yo'q.</p>
+{% endfor %}
+
+</body>
+</html>

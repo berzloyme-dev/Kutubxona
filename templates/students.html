@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kutbxona | Talabalar</title>
+    <style>
+        /* Umumiy stil */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f6f8;
+            color: #333;
+            margin: 0;
+            padding: 0 20px;
+        }
+
+        h1 {
+            color: #2c3e50;
+        }
+
+        a {
+            text-decoration: none;
+            color: #3498db;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        hr {
+            border: 0;
+            height: 1px;
+            background: #ddd;
+            margin: 20px 0;
+        }
+
+        /* Talabalar ro'yxati */
+        .student-list {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        .student-list p {
+            margin: 10px 0;
+            font-size: 18px;
+        }
+
+        /* Forma */
+        form {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            max-width: 400px;
+        }
+
+        form label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        form input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        form button {
+            background-color: #3498db;
+            color: #fff;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        form button:hover {
+            background-color: #2980b9;
+        }
+
+        /* Link bosh sahifa */
+        .home-link {
+            display: inline-block;
+            margin-bottom: 15px;
+            padding: 8px 12px;
+            background-color: #3498db;
+            color: #fff;
+            border-radius: 5px;
+        }
+
+        .home-link:hover {
+            background-color: #2980b9;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Talabalar ro`yxati</h1>
+    <a class="home-link" href="/">Bosh sahifa</a>
+    <div class="student-list">
+        {% for student in students %}
+            <p>{{ forloop.counter }}. <a href="/students/{{ student.id }}/">{{ student.ism }}</a></p>
+        {% endfor %}
+    </div>
+
+    <h1>Yangi talaba qo'shish</h1>
+    <form method="post">
+        {% csrf_token %}
+        <label>Ism</label>
+        <input type="text" name="ism" placeholder="Talaba ismini kiriting" required>
+
+        <label>Guruh</label>
+        <input type="text" name="guruh" placeholder="Talaba guruhuni kiriting" required>
+
+        <label>Kurs</label>
+        <input type="number" name="kurs" placeholder="Talaba kursini kiriting" required>
+
+        <label>Kitoblar soni</label>
+        <input type="number" name="kitob_soni" placeholder="Kitoblar sonini kiriting" required>
+
+        <button type="submit">Qo'shish</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tirik mualliflar</title>
+</head>
+<body>
+
+<h1>Tirik mualliflar</h1>
+<hr>
+
+{% for a in authors %}
+    <p>{{ a.ism }} — {{ a.tugilgan_sana }}</p>
+{% empty %}
+    <p>Tirik mualliflar yo‘q.</p>
+{% endfor %}
+
+</body>
+</html>

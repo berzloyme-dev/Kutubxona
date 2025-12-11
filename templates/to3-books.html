@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Top 3 kitob</title>
+</head>
+<body>
+
+<h1>Sahifasi eng katta 3 ta kitob</h1>
+<hr>
+
+{% for book in books %}
+    <p>{{ forloop.counter }}. {{ book.nom }} — {{ book.sahifa }} sahifa</p>
+{% empty %}
+    <p>Kitoblar topilmadi.</p>
+{% endfor %}
+
+</body>
+</html>

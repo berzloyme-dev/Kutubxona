@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Eng katta yoshli mualliflar</title>
+</head>
+<body>
+
+<h1>Yoshi eng katta 3 ta muallif</h1>
+<hr>
+
+{% for a in authors %}
+    <p>{{ forloop.counter }}. {{ a.ism }} — {{ a.tugilgan_sana }}</p>
+{% empty %}
+    <p>Mualliflar yo‘q.</p>
+{% endfor %}
+
+</body>
+</html>
